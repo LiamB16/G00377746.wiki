@@ -3,6 +3,7 @@ For this project, i created an application based on Steam, a web service that le
 
 
 Upon opening the app, you will be directed to the home page with five options like view logo, select preferred genre of game, view steam products, view names of founders and geolocator.
+![](https://github.com/LiamB16/G00377746/blob/main/src/app/images/HomePageApp.png)
 
 clicking the logo page allows you to view the logo for steam.
 
