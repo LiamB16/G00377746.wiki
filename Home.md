@@ -1,3 +1,16 @@
 
-For this project, i created an application based on Steam, a web service that lets you purchase and download PC games.![](HomePageApp.png)
+For this project, i created an application based on Steam, a web service that lets you purchase and download PC games.
+
+
+Upon opening the app, you will be directed to the home page with five options like view logo, select preferred genre of game, view steam products, view names of founders and geolocator.
+
+clicking the logo page allows you to view the logo for steam.
+
+clicking the name of founders allows you to view the names of the creators of steams and their roles in the development using two way data binding.
+
+clicking preferred genre of game allows you to set your favorite game genre like action/adventure, horror, etc. 
+
+clicking the view steam products allows you to view the products on steam using an api to get json data.
+
+clicking geolocator allows you to use the geolocator to track your current position as part of the plugin requirement. 
 
